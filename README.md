@@ -1,13 +1,8 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-<!--
-**1ma4d/1ma4d** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Imaad, I am a graduate in BSc Mathematics at Queen Mary University of London interested in financial services and AI.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on building websites using Claude, check my "beginners guide to investing" one out [here](https://1ma4d.github.io/Websites/beginners-guide-to-investing)
+- 🌱 I’m currently learning AI prompting and Claude Cowork, Design and Code
+- 📫 How to reach me: imaad.f.siddiqui@gmail.com
 
-
--->
